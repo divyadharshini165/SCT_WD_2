@@ -43,7 +43,7 @@ Copy code
 ## How to Run the Project
 
 1. Clone the repository:
-   git clone https://github.com/your-username/SCT_WD_2.git
+   git clone https://github.com/divyadharshini165/SCT_WD_2
 
 yaml
 Copy code
@@ -64,6 +64,6 @@ Copy code
 
 ---
 
-## Live Demo (Optional)
+## Live Demo 
 
-Add your deployed project link here (Netlify / GitHub Pages).
+https://sct-wd-2-stopwatch.netlify.app/
